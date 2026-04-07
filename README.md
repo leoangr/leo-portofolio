@@ -6,7 +6,8 @@ If You want to clone this portofolio, follow this step:
 #### 1. Clone this repository
 
 ```bash
-pip install foobar
+git clone https://github.com/leoangr/leo-portofolio.git
+cd leo-portofolio
 ```
 
 #### 2. Install
