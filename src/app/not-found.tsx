@@ -65,7 +65,7 @@ const NotFound = () => {
                         Back to Portfolio
                     </Link>
                     <Link
-                        href="/links"
+                        href="/tree"
                         className="flex flex-row gap-2 justify-center items-center btn-cta-second"
                     >
                         <ExternalLink className="w-4 h-4" />

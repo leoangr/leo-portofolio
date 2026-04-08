@@ -12,7 +12,7 @@ const bio = [
     { label: "Role", value: "Web Developer" },
     { label: "Focus", value: "Building Website" },
     { label: "Location", value: "Indonesia" },
-    { label: "Working on", value: "SharelinkTap", link: "https://sharelinktap.com/" },
+    { label: "Currently", value: "SharelinkTap", link: "https://sharelinktap.com/" },
 ];
 
 const About = () => {
@@ -67,7 +67,7 @@ const About = () => {
                                     <span className="text-xs text-[var(--muted-foreground)] uppercase tracking-wider">{item.label}</span>
                                     {item.link
                                         ? <p className="text-sm font-medium text-[var(--foreground)] mt-0.5">
-                                            {item.label} <a href={item.link} target="_blank" className="text-[var(--primary)]">{item.value}</a>
+                                            Working on <a href={item.link} target="_blank" className="text-[var(--primary)]">{item.value}</a>
                                         </p>
                                         : <p className="text-sm font-semibold text-[var(--foreground)] mt-0.5">{item.value}</p>
                                     }

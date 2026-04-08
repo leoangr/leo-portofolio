@@ -62,10 +62,10 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
                     >
                         {/* Header image */}
                         <div className="relative bg-gradient-to-br from-[var(--primary)]/10 to-[var(--accent)]/10 flex items-center justify-center overflow-hidden rounded-t-2xl">
-                            <div className="h-[40vh] mb-5">
+                            <div>
                                 {project.image
-                                    ? <img src={project.image} alt={project.title} className="w-full object-cover" />
-                                    : <div className="flex items-center text-6xl font-bold text-[var(--primary)]/20 w-full h-full">
+                                    ? <img src={project.image} alt={project.title} className="w-full sm:h-auto object-cover " />
+                                    : <div className="flex items-center text-6xl font-bold h-[40vh] text-[var(--primary)]/20 w-full">
                                         {project.title[0]}
                                     </div>
                                 }
@@ -80,7 +80,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
 
                         <div className="p-6 sm:p-8 space-y-6">
                             <div>
-                                <h2 className="text-2xl font-bold text-[var(--foreground)] text-balance">{project.title}</h2>
+                                <h2 className="text-xl font-bold text-[var(--foreground)] text-balance">{project.title}</h2>
                                 <div className="flex flex-wrap gap-2 mt-3">
                                     {project.tags.map((t) => (
                                         <span key={t} className="text-xs font-medium px-3 py-1 rounded-lg bg-[var(--primary)]/10 text-[var(--primary)]">
@@ -143,7 +143,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center gap-2 text-sm font-medium px-5 py-2.5 rounded-xl bg-[var(--primary)] text-[var(--foreground)] hover:opacity-90 transition-opacity active:scale-[0.97]"
                                     >
-                                        Visit Website <ExternalLink size={14} />
+                                        Visit <ExternalLink size={14} />
                                     </a>
                                 )}
                                 {project.githubUrl && (
@@ -153,7 +153,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center gap-2 text-sm font-medium px-5 py-2.5 rounded-xl bg-[#161616] text-[var(--foreground)] hover:opacity-90 transition-opacity active:scale-[0.97]"
                                     >
-                                        Source Code <FaGithub size={14} />
+                                        Code <FaGithub size={14} />
                                     </a>
                                 )}
                             </div>

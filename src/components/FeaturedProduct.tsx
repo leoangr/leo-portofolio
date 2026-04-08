@@ -6,21 +6,20 @@ import { ArrowRight } from "lucide-react";
 import ProjectModal, { ProjectData } from "./ProjectModal";
 
 const products: ProjectData[] = [
-  {
-    title: "SharelinkTap",
-    description: "Platform dukungan digital yang menghubungkan kreator dengan pendukung mereka melalui interaksi real-time",
-    longDescription: "SharelinkTap adalah platform dukungan digital yang menghubungkan creator dengan pendukungnya secara mudah, cepat, dan aman. Kami membantu creator menerima dukungan dalam berbagai bentuk—mulai dari pesan, media, hingga interaksi kreatif—tanpa proses yang rumit. Kami percaya bahwa setiap karya pantas mendapatkan apresiasi. Dengan SharelinkTap, creator dapat fokus berkarya, sementara kami menangani sistem dukungan, pembayaran, dan pengelolaan interaksi dengan pendukung.",
-    tags: ["Hybrid", "Mediashare", "Monetization", "Creator"],
-    features: [
-      "Dukungan Berbayar & Gratis",
-      "Interaksi Real-Time",
-      "Media Share & Overlay Streaming",
-      "Dashboard Creator",
-      "Penarikan Dana Transparan",
-    ],
-    url: "https://sharelinktap.com/",
-    image: "/placeholder.svg",
-  },
+    {
+        title: "SharelinkTap",
+        description: "Platform dukungan digital yang menghubungkan kreator dengan pendukung mereka melalui interaksi real-time",
+        longDescription: "SharelinkTap adalah platform dukungan digital yang menghubungkan creator dengan pendukungnya secara mudah, cepat, dan aman. Kami membantu creator menerima dukungan dalam berbagai bentuk—mulai dari pesan, media, hingga interaksi kreatif—tanpa proses yang rumit. Kami percaya bahwa setiap karya pantas mendapatkan apresiasi. Dengan SharelinkTap, creator dapat fokus berkarya, sementara kami menangani sistem dukungan, pembayaran, dan pengelolaan interaksi dengan pendukung.",
+        tags: ["Hybrid", "Mediashare", "Monetization", "Creator"],
+        features: [
+            "Dukungan Berbayar & Gratis",
+            "Interaksi Real-Time",
+            "Media Share & Overlay Streaming",
+            "Dashboard Creator",
+            "Penarikan Dana Transparan",
+        ],
+        url: "https://sharelinktap.com/"
+    },
 ];
 
 const FeaturedProduct = () => {
@@ -41,8 +40,13 @@ const FeaturedProduct = () => {
                     {products.map((p, i) => (
                         <ScrollReveal key={p.title} delay={i * 0.1}>
                             <div className="card-shadow card-project">
-                                <div className="w-full sm:w-48 h-32  bg-image-project">
-                                    <span>{p.title[0]}</span>
+                                <div className="w-full sm:w-fit overflow-hidden">
+                                    {p.image
+                                        ? <img src={p.image} alt={p.title} className="w-full h-32 object-cover" />
+                                        : <div className="w-full sm:min-w-48 h-32 bg-image-project mb-5">
+                                            <span>{p.title[0]}</span>
+                                        </div>
+                                    }
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <h3 className="title-card-project">{p.title}</h3>
