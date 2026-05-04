@@ -18,7 +18,8 @@ const products: ProjectData[] = [
             "Dashboard Creator",
             "Penarikan Dana Transparan",
         ],
-        url: "https://sharelinktap.com/"
+        url: "https://sharelinktap.com/",
+        image: "/project/sharelinktap-landing.png"
     },
 ];
 

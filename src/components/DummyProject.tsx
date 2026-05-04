@@ -7,6 +7,17 @@ import { useState } from "react";
 
 const projects: ProjectData[] = [
     {
+        title: "BaliRide",
+        description: "A vehicle rental website in Bali",
+        longDescription: "A vehicle rental website in Bali. Built with WordPress and easily customizable through admin controls",
+        tags: ["WordPress", "PHP Native", "Rental Website"],
+        techStack: ["WordPress", "PHP Native", "CSS"],
+        features: ["Recommendation Vehicle Section", "All Vehicles Section with Filter Functions (Category Buttons and Search Input)", "Vehicle Detail Page for More Information About the Vehicle", "Booking via WhatsApp for Easy Connection to Customer Service"],
+        image: "/project/bali-ride-poster.png",
+        url: "https://balirent.infinityfreeapp.com/",
+        githubUrl: "https://github.com/leoangr/bali-rent-theme-leo"
+    },
+    {
         title: "QR Code Generator Web App",
         description: "A web-based QR code generator that creates lifetime QR codes with instant download and sharing options",
         longDescription: "QR Code Generator is a public web application that allows users to generate QR codes for URLs and text quickly and efficiently. Built as an online tool, the platform enables users to create lifetime QR codes that remain accessible without expiration. Users can download QR codes in PNG format or instantly share them without downloading. The application is designed with a modern, user-friendly interface and optimized for performance",
@@ -54,10 +65,10 @@ const DummyProject = () => {
                     </h2>
                 </ScrollReveal>
 
-                <div className="mt-12 grid-auto-style gap-5">
+                <div className="mt-12 grid-auto-style gap-5 items-stretch">
                     {projects.map((p, i) => (
                         <ScrollReveal key={p.title} delay={i * 0.07}>
-                            <div className="card-shadow card-project-client rounded-xl overflow-hidden">
+                            <div className="h-full card-shadow card-project-client rounded-xl overflow-hidden">
                                 <div className="overflow-hidden mb-5">
                                     {p.image
                                         ? <img src={p.image} alt={p.title} className="w-full h-[185px] object-cover" />

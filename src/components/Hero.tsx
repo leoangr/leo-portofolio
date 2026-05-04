@@ -27,8 +27,7 @@ const Hero = () => {
 
                 <ScrollReveal delay={0.08}>
                     <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-[var(--foreground)] leading-[1.05] max-w-4xl text-balance">
-                        I build scalable <span className="text-[var(--primary)]">web apps</span>{" "}
-                        {/* <span className="gradient-text">&amp; monetization platforms</span> */}
+                        I build scalable <span className="text-[var(--primary)]">web apps</span>
                     </h1>
                 </ScrollReveal>
 
